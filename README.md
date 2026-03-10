@@ -56,6 +56,12 @@ var ReportTypes = []ReportType{
 
 ## Installation
 
+### Download Release
+
+1. Download a binary for your system from [releases](https://github.com/joostvanwollingen/easee-report/releases)
+2. On Mac you may have to remove the quarantine attribute: `xattr -d com.apple.quarantine ./easee-report-darwin-arm64`
+3. Make executable: `chmod +x easee-report-darwin-arm64`
+
 ### Prerequisites
 
 - [Go](https://golang.org/) 1.25.6 or later
